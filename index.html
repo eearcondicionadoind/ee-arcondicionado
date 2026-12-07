@@ -7,7 +7,7 @@
 <meta name="description" content="E&amp;E Ar Condicionado Industrial: montagem de chillers, montagem hidráulica, troca de válvulas, fan-coils, torres de resfriamento, bombas, isolamento térmico e sistemas de incêndio. 30 anos de experiência, atendimento em todo o Brasil.">
 <meta property="og:title" content="E&amp;E Ar Condicionado Industrial">
 <meta property="og:description" content="Montagem de chillers e sistemas de água gelada. 30 anos de experiência, atendimento em todo o Brasil.">
-<meta property="og:image" content="img/cartao.jpg">
+<meta property="og:image" content="cartao.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3a8c'/%3E%3Cg stroke='white' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M32 10v44M13 21l38 22M13 43l38-22'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,7 +87,7 @@ a{color:inherit}
 @media(max-width:600px){.facts div{border-left:0;border-top:1px solid rgba(255,255,255,.18)}.facts div:first-child{border-top:0}}
 </style>
 <section class="hero" id="inicio">
-  <img src="img/hero.jpg" alt="Tubulação de água gelada montada na cobertura, sobre as unidades de climatização">
+  <img src="hero.jpg" alt="Tubulação de água gelada montada na cobertura, sobre as unidades de climatização">
   <div class="wrap band">
     <h1>Montagem de chillers e sistemas de água gelada</h1>
     <p>Montagem hidráulica, troca de válvulas, fan-coils, torres, bombas, isolamento térmico e sistemas de incêndio para indústrias, hospitais e comércio.</p>
@@ -231,7 +231,7 @@ textarea{min-height:110px;resize:vertical}
         <div class="ct-item"><a class="mail" href="mailto:eearcondicionado.ind@gmail.com">eearcondicionado.ind@gmail.com</a><small>E-mail</small></div>
         <div class="ct-item"><div class="n" style="font-size:20px">CNPJ 70.304.809/0001-92<small>E&amp;E Ar Condicionado Industrial</small></div></div>
       </div>
-      <img class="card-img" src="img/cartao.jpg" alt="Cartão da E&amp;E Ar Condicionado Industrial com o WhatsApp (11) 93386-6181" loading="lazy">
+      <img class="card-img" src="cartao.jpg" alt="Cartão da E&amp;E Ar Condicionado Industrial com o WhatsApp (11) 93386-6181" loading="lazy">
     </div>
     <form id="f" novalidate>
       <h3>Pedir orçamento</h3>
@@ -280,11 +280,11 @@ footer b{color:#fff;font:italic 800 22px "Barlow Condensed",sans-serif}
   ];
   const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const gal = document.getElementById('gal');
-  gal.innerHTML = fotos.map((f, i) => `<button type="button" class="${f[2] ? 'wide' : ''}" data-i="${i}" aria-label="Ampliar: ${esc(f[1])}"><img src="img/${f[0]}" alt="${esc(f[1])}" loading="lazy" style="object-position:${f[3] || 'center'}"><span>${esc(f[1])}</span></button>`).join('');
+  gal.innerHTML = fotos.map((f, i) => `<button type="button" class="${f[2] ? 'wide' : ''}" data-i="${i}" aria-label="Ampliar: ${esc(f[1])}"><img src="${f[0]}" alt="${esc(f[1])}" loading="lazy" style="object-position:${f[3] || 'center'}"><span>${esc(f[1])}</span></button>`).join('');
   const dlg = document.getElementById('dlg'), di = document.getElementById('dlgimg'), dc = document.getElementById('dlgcap');
   gal.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    const f = fotos[+b.dataset.i]; di.src = 'img/' + f[0]; di.alt = f[1]; dc.textContent = f[1];
+    const f = fotos[+b.dataset.i]; di.src = f[0]; di.alt = f[1]; dc.textContent = f[1];
     if (dlg.showModal) dlg.showModal();
   });
   document.getElementById('dlgx').addEventListener('click', () => dlg.close());
